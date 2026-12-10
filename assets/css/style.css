@@ -315,7 +315,7 @@ html:not([data-theme="dark"]) .highlight .gs {
 }
 
 /* pixel flower */
-#about { display: flex; align-items: flex-start; gap: 18px; }
+#about { margin-top: 5.5rem; display: flex; align-items: flex-start; gap: 18px; }
 #about p { margin-top: 0; }
 .pixel-flower { flex: none; margin-top: 4px; image-rendering: pixelated; overflow: visible; }
 .pixel-flower .p { fill: #e5383b; }
