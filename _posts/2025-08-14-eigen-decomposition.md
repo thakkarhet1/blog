@@ -4,6 +4,7 @@ title: Eigen Decomposition
 date: '2025-08-14 17:00:16'
 obsidian_sync: true
 obsidian_source: History/00-Here/Domains/Mathematics/Eigen Decomposition.md
+section: Mathematics
 tags:
 - mathematics
 - linear-algebra

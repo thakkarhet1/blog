@@ -4,6 +4,7 @@ title: Differential Equation Orders
 date: '2025-07-31 22:29:24'
 obsidian_sync: true
 obsidian_source: History/01-Global/Differential Equation Orders.md
+section: Mathematics
 tags:
 - mathematics
 - differential-equations

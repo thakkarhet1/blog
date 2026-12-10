@@ -4,6 +4,7 @@ title: Higher Dimensions vs Configuration Space
 date: '2025-07-31 22:22:44'
 obsidian_sync: true
 obsidian_source: History/01-Global/Higher dimensions vs Configuration space.md
+section: Chaos Theory
 tags:
 - mathematics
 - physics

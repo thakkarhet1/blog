@@ -327,3 +327,5 @@ html:not([data-theme="dark"]) .highlight .gs {
 @media (max-width: 480px) { #about { flex-direction: column; gap: 6px; } }
 
 #writing { margin-top: 5.5rem; }
+
+.section-name { font-size: 1.05rem; margin: 2rem 0 .75rem; color: var(--meta); font-weight: normal; text-transform: lowercase; }

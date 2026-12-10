@@ -4,6 +4,7 @@ title: Architectural Paradigms
 date: '2026-05-07 14:25:51'
 obsidian_sync: true
 obsidian_source: History/01-Global/Architectural Paradigms.md
+section: Deep Learning
 ---
 
 | **#** | **Paradigm**                             | **Core Idea**                                 | **Typical Architectures / Methods**     | **Strengths**                      | **Weaknesses**               | **Common Applications**            |

@@ -7,14 +7,6 @@ layout: default
 </section>
 
 <section id="writing">
-  <span class="h1"><a href="{{ '/archive/' | relative_url }}">Latest articles</a></span>
-  <ul class="post-list">
-    {% for post in site.posts limit: 10 %}
-    <li class="post-item">
-      <span class="meta">{{ post.date | date: "%Y-%m-%d" }}</span>
-      <span><a href="{{ post.url | relative_url }}">{{ post.title }}</a></span>
-    </li>
-    {% endfor %}
-  </ul>
-  <p><a href="{{ '/archive/' | relative_url }}">all {{ site.posts.size }} articles &rarr;</a></p>
+  <span class="h1">Articles</span>
+  {% include sectioned-posts.html %}
 </section>

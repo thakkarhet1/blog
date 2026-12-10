@@ -4,6 +4,7 @@ title: Linear Algebra
 date: '2025-08-12 06:54:07'
 obsidian_sync: true
 obsidian_source: History/00-Here/Domains/Mathematics/Linear Algebra.md
+section: Mathematics
 tags:
 - mathematics
 - linear-algebra

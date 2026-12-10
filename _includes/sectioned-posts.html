@@ -1,0 +1,29 @@
+{% assign order = site.data.sections %}
+{% assign by_section = site.posts | group_by: "section" %}
+{% for name in order %}
+  {% assign group = by_section | where: "name", name | first %}
+  {% if group %}
+  <h2 class="section-name">{{ name }}</h2>
+  <ul class="post-list">
+    {% for post in group.items %}
+    <li class="post-item">
+      <span class="meta">{{ post.date | date: "%Y-%m-%d" }}</span>
+      <span><a href="{{ post.url | relative_url }}">{{ post.title }}</a></span>
+    </li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+{% endfor %}
+{% assign rest = "" | split: "" %}
+{% for post in site.posts %}{% unless order contains post.section %}{% assign rest = rest | push: post %}{% endunless %}{% endfor %}
+{% if rest.size > 0 %}
+  <h2 class="section-name">Other</h2>
+  <ul class="post-list">
+    {% for post in rest %}
+    <li class="post-item">
+      <span class="meta">{{ post.date | date: "%Y-%m-%d" }}</span>
+      <span><a href="{{ post.url | relative_url }}">{{ post.title }}</a></span>
+    </li>
+    {% endfor %}
+  </ul>
+{% endif %}

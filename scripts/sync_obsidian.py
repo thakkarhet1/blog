@@ -19,6 +19,23 @@ IMG_EXT = {".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp"}
 FM_RE = re.compile(r"\A---\s*\n(.*?)\n---\s*(?:\n|\Z)", re.S)
 
 
+# Blog section for each note (lowercase note stem). A `section:` key in the note's
+# frontmatter wins; otherwise this map; otherwise the note's parent folder name.
+SECTIONS = {
+    "chaos and reductionism": "Chaos Theory", "hamiltonian phase space": "Chaos Theory",
+    "principle of least action": "Chaos Theory", "higher dimensions vs configuration space": "Chaos Theory",
+    "game of life- taxonomy": "Cellular Automata",
+    "eigen decomposition": "Mathematics", "forward euler integration": "Mathematics",
+    "linear algebra": "Mathematics", "the four fundamental subspaces": "Mathematics",
+    "transpose of a matrix": "Mathematics", "differential equation orders": "Mathematics",
+    "optimizer": "Deep Learning", "positional encoding": "Deep Learning",
+    "tokenizer": "Deep Learning", "architectural paradigms": "Deep Learning",
+    "beta waves 13-30hz": "EEG", "erd-ers": "EEG", "mu rhythm 7.5-12.5hz": "EEG",
+    "ch2 the return of chaos": "Books", "preface": "Books", "chapter 2": "Books",
+    "u.g. krishnamurti": "Reflections", "ponderings": "Reflections",
+}
+
+
 def slugify(s):
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:80].strip("-") or "post"
@@ -161,6 +178,7 @@ def main():
         head = {"layout": "post", "title": str(fm.get("title") or p.stem),
                 "date": date.strftime("%Y-%m-%d %H:%M:%S"),
                 "obsidian_sync": True, "obsidian_source": str(p.relative_to(vault))}
+        head["section"] = str(fm.get("section") or SECTIONS.get(p.stem.lower()) or p.parent.name)
         if tags: head["tags"] = tags
         out = "---\n" + yaml.safe_dump(head, allow_unicode=True, sort_keys=False) + "---\n\n" + "".join(parts)
         results.append((name, out))

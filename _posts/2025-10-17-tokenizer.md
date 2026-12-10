@@ -4,6 +4,7 @@ title: Tokenizer
 date: '2025-10-17 19:21:52'
 obsidian_sync: true
 obsidian_source: History/00-Here/Projects/Transformers/Tokenizer.md
+section: Deep Learning
 tags:
 - deep-learning
 - transformers

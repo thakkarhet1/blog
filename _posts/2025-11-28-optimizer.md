@@ -4,6 +4,7 @@ title: Optimizer
 date: '2025-11-28 20:46:58'
 obsidian_sync: true
 obsidian_source: History/00-Here/Domains/Deep Learning/Optimizers/Optimizer.md
+section: Deep Learning
 tags:
 - deep-learning
 - optimization

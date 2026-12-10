@@ -4,6 +4,7 @@ title: 'Game of Life: Taxonomy'
 date: '2025-09-03 21:49:54'
 obsidian_sync: true
 obsidian_source: History/00-Here/Domains/CellularAutomata/Game of Life- Taxonomy.md
+section: Cellular Automata
 tags:
 - cellular-automata
 - emergence

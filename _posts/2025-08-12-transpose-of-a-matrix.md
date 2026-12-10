@@ -4,6 +4,7 @@ title: Transpose of a Matrix
 date: '2025-08-12 21:30:15'
 obsidian_sync: true
 obsidian_source: History/00-Here/Domains/Mathematics/Transpose of a Matrix.md
+section: Mathematics
 tags:
 - mathematics
 - linear-algebra

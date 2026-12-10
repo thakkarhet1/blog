@@ -3,16 +3,5 @@ layout: default
 ---
 <section id="archive">
   <span class="h1">{{ page.title }}</span>
-  {% assign by_year = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
-  {% for year in by_year %}
-  <h2 class="year">{{ year.name }}</h2>
-  <ul class="post-list">
-    {% for post in year.items %}
-    <li class="post-item">
-      <span class="meta">{{ post.date | date: "%m-%d" }}</span>
-      <span><a href="{{ post.url | relative_url }}">{{ post.title }}</a></span>
-    </li>
-    {% endfor %}
-  </ul>
-  {% endfor %}
+  {% include sectioned-posts.html %}
 </section>

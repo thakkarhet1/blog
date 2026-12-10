@@ -4,6 +4,7 @@ title: The Four Fundamental Subspaces
 date: '2025-08-09 19:08:00'
 obsidian_sync: true
 obsidian_source: History/00-Here/Domains/Mathematics/The Four Fundamental Subspaces.md
+section: Mathematics
 tags:
 - mathematics
 - linear-algebra

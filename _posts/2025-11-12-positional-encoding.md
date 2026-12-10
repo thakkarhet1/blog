@@ -4,6 +4,7 @@ title: Positional Encoding
 date: '2025-11-12 18:29:57'
 obsidian_sync: true
 obsidian_source: History/00-Here/Projects/Transformers/Positional encoding.md
+section: Deep Learning
 tags:
 - deep-learning
 - transformers

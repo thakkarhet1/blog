@@ -4,6 +4,7 @@ title: Forward Euler Integration
 date: '2025-07-31 22:29:24'
 obsidian_sync: true
 obsidian_source: History/00-Here/Domains/Mathematics/Forward Euler Integration.md
+section: Mathematics
 tags:
 - mathematics
 - numerical-methods

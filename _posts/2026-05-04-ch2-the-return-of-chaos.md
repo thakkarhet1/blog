@@ -4,6 +4,7 @@ title: 'Deep Simplicity – Ch. 2: The Return of Chaos'
 date: '2026-05-04 15:50:21'
 obsidian_sync: true
 obsidian_source: History/00-Here/Books/Deep Simplicity/Ch2 The Return of Chaos.md
+section: Books
 tags:
 - book-notes
 - chaos-theory

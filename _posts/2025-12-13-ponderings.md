@@ -4,6 +4,7 @@ title: Ponderings
 date: '2025-12-13 05:36:15'
 obsidian_sync: true
 obsidian_source: History/01-Global/Ponderings.md
+section: Reflections
 tags:
 - emergence
 - philosophy
