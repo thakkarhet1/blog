@@ -1,0 +1,20 @@
+title: Het's Blog
+description: Notes and write-ups.
+author: Het Thakkar
+theme: minima
+url: "https://thakkarhet1.github.io"
+baseurl: "/blog"
+
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - LICENSE
+  - README.md
