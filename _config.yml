@@ -1,7 +1,6 @@
 title: Het's Blog
-description: Notes and write-ups.
+description: Research notes on neuroscience, EEG decoding, deep learning and AI safety.
 author: Het Thakkar
-theme: minima
 url: "https://thakkarhet1.github.io"
 baseurl: "/blog"
 
