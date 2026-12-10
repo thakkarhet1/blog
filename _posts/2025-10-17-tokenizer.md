@@ -63,7 +63,6 @@ Output: 10922 134 4778 ...  <- unicode text
 - Feeding raw byte-sequences into language models: [Paper](https://arxiv.org/abs/2305.07185)
 
 - [Byte-pair encoding example](https://en.wikipedia.org/wiki/Byte-pair_encoding#Example_2)
-- 
 
 ## Related
-[BERT]({% post_url 2025-11-13-bert %})  BERT Tokenizer
+BERT  BERT Tokenizer

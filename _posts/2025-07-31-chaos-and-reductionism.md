@@ -79,4 +79,4 @@ Where this failed to be explained with reductionism was when after a couple of l
 [1:16:09](https://www.youtube.com/watch?v=_njf8jwEGRo&t=4569s) Explanation of a fractal #Divedeeper 
 
 ## Related
-[Hamiltonian Phase Space]({% post_url 2025-12-09-hamiltonian-phase-space %})  Duality: Logic vs Emergence  [Game of Life: Taxonomy]({% post_url 2025-09-03-game-of-life-taxonomy %})  [Catastrophic forgetting]({% post_url 2025-07-31-catastrophic-forgetting %})
+[Hamiltonian Phase Space]({% post_url 2025-12-09-hamiltonian-phase-space %})  Duality: Logic vs Emergence  [Game of Life: Taxonomy]({% post_url 2025-09-03-game-of-life-taxonomy %})  Catastrophic forgetting

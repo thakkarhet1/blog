@@ -9,7 +9,7 @@ tags:
 - transformers
 ---
 
- s **Intuitive picture:**
+**Intuitive picture:**
 	
 Imagine you’re assigning each position a **unique “fingerprint” of waves**:
 	
@@ -26,4 +26,4 @@ Because the sinusoids are continuous and periodic, the model can **learn relatio
 	
 
 ## Related
-Attention  [BERT]({% post_url 2025-11-13-bert %})
+Attention  BERT

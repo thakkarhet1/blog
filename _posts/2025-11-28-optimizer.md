@@ -80,4 +80,4 @@ Adam:
 - **Strength:** Extremely stable, robust to noise, good default for transformers and deep nets.
 
 ## Related
-SGD  [Gradient Descent]({% post_url 2025-12-18-gradient-descent %})  [Local Minima]({% post_url 2026-01-11-local-minima %})
+SGD  Gradient Descent  Local Minima

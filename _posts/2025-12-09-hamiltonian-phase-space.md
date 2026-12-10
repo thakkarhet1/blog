@@ -48,14 +48,5 @@ According to Newton's 2nd Law of Motion:
 The rate of change of momentum is equal to the force applied.
 (Momentum is a derivative of force)
 
-
-
-
-### Linkedin Post:
-
-Principle of least action in Nature
-In Physics, Maths, and biology
-In AI and RL
-
 ## Related
 [Principle of Least action]({% post_url 2025-12-10-principle-of-least-action %})  [Forward Euler Integration]({% post_url 2025-07-31-forward-euler-integration %})  [Differential Equation Orders]({% post_url 2025-07-31-differential-equation-orders %})
