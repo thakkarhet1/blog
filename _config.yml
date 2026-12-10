@@ -12,7 +12,11 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
 
+kramdown:
+  math_engine: null
+
 exclude:
+  - scripts
   - Gemfile
   - Gemfile.lock
   - vendor
