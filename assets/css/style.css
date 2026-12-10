@@ -326,4 +326,4 @@ html:not([data-theme="dark"]) .highlight .gs {
 @media (prefers-reduced-motion: reduce) { .pixel-flower .sway { animation: none; } }
 @media (max-width: 480px) { #about { flex-direction: column; gap: 6px; } }
 
-#writing { margin-top: 3.5rem; }
+#writing { margin-top: 5.5rem; }
