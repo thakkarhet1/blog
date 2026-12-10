@@ -5,20 +5,30 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% seo %}
   {% feed_meta %}
-  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (['dark', 'light', 'white', 'classic'].indexOf(t) < 0)
+        t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   {% include custom-head.html %}
 </head>
 <body>
   <div class="content">
     {% unless page.layout == 'post' %}
     <header id="header">
-      <a href="{{ '/' | relative_url }}"><h1>{{ site.title }}</h1></a>
+      <a href="{{ '/' | relative_url }}"><h1>{% include cactus.html %}<span>{{ site.title }}</span></h1></a>
       <nav id="nav">
         <ul>
           <li><a href="{{ '/' | relative_url }}">home</a></li>
           <li><a href="{{ '/about/' | relative_url }}">about</a></li>
           <li><a href="{{ '/archive/' | relative_url }}">articles</a></li>
           <li><a href="{{ '/feed.xml' | relative_url }}">rss</a></li>
+          <li><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch colour scheme" title="Switch colour scheme"></button></li>
         </ul>
       </nav>
     </header>
@@ -40,5 +50,20 @@
       </nav>
     </footer>
   </div>
+  <script>
+    (function () {
+      var modes = ['dark', 'light', 'white', 'classic'];
+      var root = document.documentElement;
+      var btn = document.getElementById('theme-toggle');
+      function label() { if (btn) btn.title = 'Colour scheme: ' + root.getAttribute('data-theme') + ' (click to change)'; }
+      label();
+      if (btn) btn.addEventListener('click', function () {
+        var next = modes[(modes.indexOf(root.getAttribute('data-theme')) + 1) % modes.length];
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem('theme', next); } catch (e) {}
+        label();
+      });
+    })();
+  </script>
 </body>
 </html>

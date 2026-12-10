@@ -12,7 +12,7 @@ description: Use when publishing, syncing, or troubleshooting the Jekyll blog in
 - Site: https://thakkarhet1.github.io/blog/ (needs the `/blog/`). Pages source must be `main` + `/ (root)`; a wrong source (e.g. `/docs`) gives a 404. GitHub's legacy build ignores our Gemfile and uses its own Jekyll 3.10, so stick to plugins it supports (minima, jekyll-feed, jekyll-seo-tag).
 - Vault: `/Users/hetthakkar/Desktop/Research/Obsidian` (override via `--vault` / `OBSIDIAN_VAULT`).
 
-- Theme: custom Jekyll port of hexo-theme-cactus (MIT), no gem theme. Layouts in `_layouts/`, all CSS in `assets/css/style.css` (CSS variables; dark default, light via `prefers-color-scheme`; font stack is Menlo monospace). Posts must use `layout: post` (the sync script sets it).
+- Theme: custom Jekyll port of hexo-theme-cactus (MIT), no gem theme. Layouts in `_layouts/`, all CSS in `assets/css/style.css` (CSS variables; four schemes dark/light/white/classic via `html[data-theme]`, chosen by a header toggle saved in localStorage, defaulting to the OS light/dark preference; Menlo monospace font; cactus icon in `_includes/cactus.html`; cacti side pattern via `html::before/::after`). Posts must use `layout: post` (the sync script sets it).
 
 ## Publishing rule
 A note is published only if its frontmatter has `publish: true` (optional: `title`, `date`, `tags`, `slug`). Unpublishing = remove/false the flag, then re-sync; the stale post is deleted. Only posts containing `obsidian_sync: true` are ever overwritten or deleted, so hand-written posts are safe.
