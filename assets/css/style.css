@@ -325,3 +325,5 @@ html:not([data-theme="dark"]) .highlight .gs {
 @keyframes flower-sway { from { transform: rotate(-4deg); } to { transform: rotate(4deg); } }
 @media (prefers-reduced-motion: reduce) { .pixel-flower .sway { animation: none; } }
 @media (max-width: 480px) { #about { flex-direction: column; gap: 6px; } }
+
+#writing { margin-top: 3.5rem; }
