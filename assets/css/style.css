@@ -313,3 +313,15 @@ html:not([data-theme="dark"]) .highlight .gs {
   color: #24292f;
   font-weight: bold;
 }
+
+/* pixel flower */
+#about { display: flex; align-items: flex-start; gap: 18px; }
+#about p { margin-top: 0; }
+.pixel-flower { flex: none; margin-top: 4px; image-rendering: pixelated; overflow: visible; }
+.pixel-flower .p { fill: #e5383b; }
+.pixel-flower .c { fill: #ffd23f; }
+.pixel-flower .s { fill: #3fa66b; }
+.pixel-flower .sway { transform-origin: 4.5px 12px; animation: flower-sway 3.2s steps(4, end) infinite alternate; }
+@keyframes flower-sway { from { transform: rotate(-4deg); } to { transform: rotate(4deg); } }
+@media (prefers-reduced-motion: reduce) { .pixel-flower .sway { animation: none; } }
+@media (max-width: 480px) { #about { flex-direction: column; gap: 6px; } }
