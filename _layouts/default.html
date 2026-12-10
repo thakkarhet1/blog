@@ -4,7 +4,6 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% seo %}
-  {% feed_meta %}
   <script>
     (function () {
       var t = null;
@@ -25,9 +24,7 @@
       <nav id="nav">
         <ul>
           <li><a href="{{ '/' | relative_url }}">home</a></li>
-          <li><a href="{{ '/about/' | relative_url }}">about</a></li>
           <li><a href="{{ '/archive/' | relative_url }}">articles</a></li>
-          <li><a href="{{ '/feed.xml' | relative_url }}">rss</a></li>
           <li><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch colour scheme" title="Switch colour scheme"></button></li>
         </ul>
       </nav>
@@ -43,7 +40,6 @@
       <nav>
         <ul>
           <li><a href="{{ '/' | relative_url }}">home</a></li>
-          <li><a href="{{ '/about/' | relative_url }}">about</a></li>
           <li><a href="{{ '/archive/' | relative_url }}">articles</a></li>
           <li><a href="https://github.com/thakkarhet1">github</a></li>
         </ul>
