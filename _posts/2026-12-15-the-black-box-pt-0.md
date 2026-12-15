@@ -8,16 +8,15 @@ section: Blogs
 ---
 
 ## An Introduction
+​	I've always romanticised intellect. I grew up loving books, shows and other content with a protagonist who solves everything with wit. Sherlock Holmes, Birbal from Akbar-Birbal, and Frederick ("Fatty") from the Five Find-Outers mysteries were all my heroes growing up.
 
-​	I've always romanticized intellect. I have grown up loving books, shows, or content with a protagonist that solves everything with wit. Sherlock Holmes, Birbal from Akbar-Birbal, Frederick(Fatty) from the mystery series- these were all my heroes growing up. 
+​	Though I enjoy the genre, I don't consider myself someone with refined logical faculties, and I'd like to take a step towards changing that. This series is an attempt to learn the scientific process and to develop the right temperament for breaking down a complex problem and digging deep with an investigative lens. I'll do it with the help of authors who have tried to understand perhaps the most popular, and certainly one of the most curious, black-box problems: artificial intelligence.
 
-​	Though I enjoy the genre, I don't consider myself to be someone with refined logical faculties. I'd like to take a step towards changing that. This series, is an attempt at learning the scientific process and at developing the right temperament for breaking down a complex problem and digging deep with an investigative lens- through the help of authors who've tried to understand perhaps the most popular, certainly a very curious black box problem: Artificial Intelligence.
+> We've created AI in our image, as God hath created us in His.
 
-> We've created AI in our image, as god hath created us in his image
+​	Yet despite having created a whole new, digital form of intelligence, and despite all the progress in AI (especially over the past decade), our understanding of how each cog in the machine works, and how it interacts with the others, remains faaaar from giving us a satisfactory picture, let alone a complete one.
 
-​	Despite creating a whole new digital form of intelligence, compared to all the progress in artificial intelligence (especially this past decade), our knowledge of how every cog in the machine works and interacts with other cogs remains faaaar from providing us with a satisfactory, let alone a complete picture. 
-
-​	The cogs and the interactions though, are very diverse in their number and their function. I decide to get into this challenging task with a whimsy; lacking structure, and avoiding the overwhelm of having to decide on the ideal starting point. In doing so, I pick the following paper:
+​	The cogs and their interactions, though, are vast in number and diverse in function. So I've decided to approach this challenging task with a bit of whimsy: without a rigid structure, and without the overwhelm of having to choose the ideal starting point. In that spirit, I've picked the following paper:
 
 > Andrew Saxe Et Al- 2014, 'Exact solutions to the nonlinear dynamics of learning in deep linear neural networks'
 
