@@ -336,4 +336,4 @@ html:not([data-theme="dark"]) .highlight .gs {
   #writing .post-item { break-inside: avoid; }
   #about { max-width: 46rem; }
 }
-article.post { max-width: 46rem; margin-left: auto; margin-right: auto; }
+article.post { max-width: 46rem; }
