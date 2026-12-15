@@ -334,6 +334,5 @@ html:not([data-theme="dark"]) .highlight .gs {
 @media (min-width: 900px) {
   #writing .post-list { columns: 2; column-gap: 3rem; }
   #writing .post-item { break-inside: avoid; }
-  #about { max-width: 46rem; }
 }
-article.post { max-width: 46rem; }
+article.post, .content > .back { max-width: 46rem; margin-left: auto; margin-right: auto; }
