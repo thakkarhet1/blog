@@ -20,3 +20,4 @@ exclude:
   - vendor
   - LICENSE
   - README.md
+timezone: Asia/Kolkata
