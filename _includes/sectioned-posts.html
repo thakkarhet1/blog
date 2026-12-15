@@ -1,3 +1,12 @@
+<h2 class="section-name">Latest</h2>
+<ul class="post-list">
+  {% for post in site.posts limit: 5 %}
+  <li class="post-item">
+    <span class="meta">{{ post.date | date: "%Y-%m-%d" }}</span>
+    <span><a href="{{ post.url | relative_url }}">{{ post.title }}</a></span>
+  </li>
+  {% endfor %}
+</ul>
 {% assign order = site.data.sections %}
 {% assign by_section = site.posts | group_by: "section" %}
 {% for name in order %}
