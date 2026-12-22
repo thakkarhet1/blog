@@ -9,7 +9,7 @@
       var t = null;
       try { t = localStorage.getItem('theme'); } catch (e) {}
       if (['dark', 'light', 'white', 'classic'].indexOf(t) < 0)
-        t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        t = 'classic';
       document.documentElement.setAttribute('data-theme', t);
     })();
   </script>
