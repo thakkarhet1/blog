@@ -12,7 +12,7 @@ section: Blogs
 
 I have always romanticised intellect. I grew up loving books, shows and other content with a protagonist who solves everything with wit. Sherlock Holmes, Birbal from Akbar-Birbal, and Frederick ("Fatty") from the Five Find-Outers mysteries were all my heroes growing up.
 
-Though I enjoy the genre, I don't consider myself someone with refined logical faculties, and I'd like to take a step towards changing that. This series is an attempt to learn the scientific process and to develop the right temperament for breaking down a complex problem. I'll do it with the help of authors who have tried to understand, perhaps the most popular, and certainly a very curious black-box problem: artificial intelligence.
+Though I enjoy the genre, I don't consider myself someone with refined logical faculties, and I'd like to take a step towards changing that. This series is an attempt to learn how scientific inquiry unfolds and to develop the right temperament for breaking down a complex problem. I'll do it with the help of authors who have tried to understand, perhaps the most popular, and certainly a very curious black-box problem: artificial intelligence.
 
 ---
 ### The Problem
