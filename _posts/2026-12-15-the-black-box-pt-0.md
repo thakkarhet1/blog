@@ -12,20 +12,20 @@ section: Blogs
 
 I have always romanticised intellect. I grew up loving books, shows and other content with a protagonist who solves everything with wit. Sherlock Holmes, Birbal from Akbar-Birbal, and Frederick ("Fatty") from the Five Find-Outers mysteries were all my heroes growing up.
 
-Though I enjoy the genre, I don't consider myself someone with refined logical faculties, and I'd like to take a step towards changing that. This series is an attempt to learn the scientific process and to develop the right temperament for breaking down a complex problem and digging deep with an investigative lens. I'll do it with the help of authors who have tried to understand perhaps the most popular, and certainly one of the most curious, black-box problems: artificial intelligence.
+Though I enjoy the genre, I don't consider myself someone with refined logical faculties, and I'd like to take a step towards changing that. This series is an attempt to learn the scientific process and to develop the right temperament for breaking down a complex problem. I'll do it with the help of authors who have tried to understand, perhaps the most popular, and certainly a very curious black-box problem: artificial intelligence.
 
 ---
 ### The Problem
 
-Yet despite having created a whole new, digital form of intelligence, and despite all the progress in AI (especially over the past decade), our understanding of how each cog in the machine works, and how it interacts with the others, remains faaaar from giving us a satisfactory picture, let alone a complete one.​ The cogs and their interactions are vast in number and diverse in function, making interpretability really complex. 
+Yet despite creating a whole new digital form of intelligence and making substantial progress—especially over the past decade—we remain **faaaar** from understanding how each cog in the machine works and interacts with the others. 
 
 > "It is so black a black box, that we don't even know if it's a black box"
 > 
 >- a wise man maybe
 
-Contemporary state-of-the-art models have several modules, each with its own set of components. This would mean different types of model architectures, learning strategies, memory modules, etc. These components and their interactions are vast in numbers and diverse in function. Although, it is precisely that: their collective strength, and the ways in which they interact, that gives rise to the contemporary form of intelligence. 
+Contemporary state-of-the-art models have several modules, each with its own set of components. Different types of model architectures, learning strategies, memory modules, etc. These components and their interactions are vast in numbers and diverse in function. Yet it is precisely this: their collective strength, and the ways in which they interact, that gives rise to artificial intelligence. 
 
-Yet, even more than a decade ago, we could observe impressive capabilities emerging from a much simpler set of components — the very foundations upon which much of today's machinery is built: Neural Networks, Gradient Descent, and Backpropagation. In order to better understand intelligence, it's necessary to understand these first.
+Yet even more than a decade ago, we could observe impressive capabilities emerging from a much simpler set of components — the very foundations upon which much of today's machinery is built: Neural Networks, Gradient Descent, and Backpropagation. In order to better understand intelligence, it is necessary to understand these first.
 
 > "Descent deez balls"
 > 
