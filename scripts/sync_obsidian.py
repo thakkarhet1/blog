@@ -124,6 +124,8 @@ def main():
         def keep(m): codes.append(m.group(0)); return f"\x00{len(codes)-1}\x00"
         chunk = re.sub(r"`[^`\n]*`", keep, chunk)
         chunk = re.sub(r"%%.*?%%", "", chunk, flags=re.S)          # obsidian comments
+        # leading zero-width-space/tab/nbsp paragraph indents are collapsed by HTML; CSS indents instead
+        chunk = re.sub(r"^[\u200b\u00a0\t ]*\u200b[\u200b\u00a0\t ]*", "", chunk, flags=re.M)
         chunk = re.sub(r"==(.+?)==", r"<mark>\1</mark>", chunk)     # highlights
         # inline math $x$ -> $$x$$ (kramdown inline); leave $$ blocks alone
         chunk = re.sub(r"(?<![\$\\])\$(?!\$)([^\$\n]+?)(?<![\s\\])\$(?!\$)", r"$$\1$$", chunk)

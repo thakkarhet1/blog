@@ -336,3 +336,10 @@ html:not([data-theme="dark"]) .highlight .gs {
   #writing .post-item { break-inside: avoid; }
 }
 article.post, .content > .back { max-width: 46rem; margin-left: auto; margin-right: auto; }
+
+/* paragraph indent + drop caps (top-level paragraphs only; not quotes/lists/callouts) */
+.entry > p { text-indent: 2em; }
+.entry > p::first-letter {
+  float: left; font-size: 3.1em; line-height: .85; font-weight: bold;
+  padding: .06em .1em 0 0; color: var(--accent);
+}
