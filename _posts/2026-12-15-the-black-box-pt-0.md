@@ -15,7 +15,8 @@ section: Blogs
 ​	Though I enjoy the genre, I don't consider myself someone with refined logical faculties, and I'd like to take a step towards changing that. This series is an attempt to learn the scientific process and to develop the right temperament for breaking down a complex problem and digging deep with an investigative lens. I'll do it with the help of authors who have tried to understand perhaps the most popular, and certainly one of the most curious, black-box problems: artificial intelligence.
 
 > "It is so black a black box, that we don't even know if it's a black box"
-> ​	​	​	​	​	​	​	​	​	​	​	​	​	​	​	- A wise man maybe
+> 
+>- A wise man maybe
 
 ​	Yet despite having created a whole new, digital form of intelligence, and despite all the progress in AI (especially over the past decade), our understanding of how each cog in the machine works, and how it interacts with the others, remains faaaar from giving us a satisfactory picture, let alone a complete one.​ The cogs and their interactions are vast in number and diverse in function, making interpretability really complex. 
 
@@ -24,7 +25,8 @@ section: Blogs
 ​	Yet, even more than a decade ago, we could observe impressive capabilities emerging from a much simpler set of components — the very foundations upon which much of today's machinery is built: Neural Networks, Gradient Descent, and Backpropagation. In order to better understand intelligence, it's necessary to understand these first.
 
 > "Descent deez balls"
-> - the wise man, yet again
+> 
+>- the wise man, yet again
 
 As a prerequisite, please refer to the works of 3blue1brown to get an intuitive understanding of neural networks and how they work: https://youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi&si=Xw9Hq_o2Fzurw4Kw
 
@@ -48,7 +50,8 @@ The paper addresses several fundamental questions:
 Even with the complexities of modern generative models stripped away, understanding how a neural network works remains challenging, largely because of the nonlinearities involved. Saxe et al. recognized this and chose to begin with deep linear neural networks instead.
 
 > "My brain too is a complex system. An inferiority complex system."
-> ​	​	​	​	​	​	​	​	​	​	​	​	​	​- The self-aware wise man
+> 
+>​- The self-aware wise man
 
 This simplification makes the learning dynamics easier to work with, allowing us to move difficult computations from the realm of numerical experimentation to analytical solutions — something we can work through with pen and paper.
 
@@ -60,5 +63,6 @@ Paper's Results:
 - They also showed that a network's initial conditions influence how quickly different patterns are learned, providing insights that contributed to improved weight initialization strategies."
 
 > "And I'll tell you all about it when I see you again"
+> 
 > ​	​	​	​	​	​	​	​	​	​	​	​	​	​	​	​	- The wiz man
 ---
