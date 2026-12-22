@@ -10,9 +10,12 @@ section: Blogs
 ---
 ### An Introduction
 
-I've always romanticised intellect. I grew up loving books, shows and other content with a protagonist who solves everything with wit. Sherlock Holmes, Birbal from Akbar-Birbal, and Frederick ("Fatty") from the Five Find-Outers mysteries were all my heroes growing up.
+I have always romanticised intellect. I grew up loving books, shows and other content with a protagonist who solves everything with wit. Sherlock Holmes, Birbal from Akbar-Birbal, and Frederick ("Fatty") from the Five Find-Outers mysteries were all my heroes growing up.
 
 Though I enjoy the genre, I don't consider myself someone with refined logical faculties, and I'd like to take a step towards changing that. This series is an attempt to learn the scientific process and to develop the right temperament for breaking down a complex problem and digging deep with an investigative lens. I'll do it with the help of authors who have tried to understand perhaps the most popular, and certainly one of the most curious, black-box problems: artificial intelligence.
+
+---
+### The Problem
 
 Yet despite having created a whole new, digital form of intelligence, and despite all the progress in AI (especially over the past decade), our understanding of how each cog in the machine works, and how it interacts with the others, remains faaaar from giving us a satisfactory picture, let alone a complete one.​ The cogs and their interactions are vast in number and diverse in function, making interpretability really complex. 
 
@@ -33,7 +36,7 @@ As a prerequisite, please refer to the works of 3blue1brown to get an intuitive 
 ---
 ### Saxe et al 2014
 
-I’d like to build this series around two questions:
+I would like to build this series around two questions:
 1. How has research shaped our understanding of artificial intelligence?
 2. What can foundational papers teach us about the way scientists think?​
 
@@ -51,16 +54,19 @@ Even with the complexities of modern generative models stripped away, understand
 
 > "My brain too is a complex system. An inferiority complex system."
 > 
->​- the self-aware wise man
+>​- the self aware wise man
 
 This simplification makes the learning dynamics easier to work with, allowing us to move difficult computations from the realm of numerical experimentation to analytical solutions — something we can work through with pen and paper.
 
-Paper's Results:
+---
+### Results Overview:
 
 "This 2014 paper studied a stripped-down kind of neural network simple enough that the researchers could work out exactly, how it learns. 
 - They found that it learns the clearest, most common patterns in its data first and the subtler ones later.
 - Consequently, learning progresses in sudden bursts, separated by long stretches where the network appears to make little progress.
 - They also showed that a network's initial conditions influence how quickly different patterns are learned, providing insights that contributed to improved weight initialization strategies."
+
+More on how they reach these foundational conclusions, in the next blog. Bye!
 
 > "And I'll tell you all about it when I see you again"
 > 

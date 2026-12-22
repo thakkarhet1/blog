@@ -22,7 +22,7 @@ html { margin: 0; height: 100%; border-top: 2px solid var(--text); -webkit-text-
 body {
   margin: 0; min-height: 100%; max-width: 62rem; margin: 0 auto; padding: 0 3rem;
   background: var(--bg); color: var(--text);
-  font: 400 14px/1.725 var(--font); text-rendering: geometricPrecision;
+  font: 250 17px/1.6 "Grenze Gotisch", var(--font); text-rendering: geometricPrecision;
   -webkit-font-smoothing: antialiased;
 }
 .content { position: relative; min-height: 100vh; padding: 4rem 0 5rem; overflow-wrap: break-word; }
@@ -337,9 +337,20 @@ html:not([data-theme="dark"]) .highlight .gs {
 }
 article.post, .content > .back { max-width: 46rem; margin-left: auto; margin-right: auto; }
 
-/* paragraph indent + drop caps (top-level paragraphs only; not quotes/lists/callouts) */
+/* paragraph indent; retro framed drop caps at the start of each section */
 .entry > p { text-indent: 2em; }
-.entry > p::first-letter {
-  float: left; font-size: 3.1em; line-height: .85; font-weight: bold;
-  padding: .06em .1em 0 0; color: var(--accent);
+.entry > h2 + p, .entry > h3 + p, .entry > h4 + p, .entry > p:first-child { text-indent: 0; }
+.entry > h2 + p::first-letter, .entry > h3 + p::first-letter, .entry > h4 + p::first-letter,
+.entry > p:first-child::first-letter {
+  float: left; font-family: "Grenze Gotisch", Georgia, serif; font-weight: 700;
+  font-size: 3.6em; line-height: .9; color: var(--accent);
+  padding: .04em .12em .02em; margin: .08em .45rem 0 0;
+  border: 3px double var(--accent); outline: 1px solid var(--accent); outline-offset: 3px;
+  background: radial-gradient(circle at 50% 120%, rgba(128,128,128,.22), transparent 70%);
+  text-shadow: 2px 2px 0 rgba(128,128,128,.35);
+}
+
+/* quotes and callouts: pixel blackletter */
+.entry blockquote, .entry blockquote p, .callout, .callout p {
+  font-family: "Jacquard 24", "Grenze Gotisch", serif; font-weight: 400; font-size: 1.2rem; line-height: 1.35; letter-spacing: .02em;
 }
