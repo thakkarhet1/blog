@@ -21,7 +21,7 @@ Yet despite having created a whole new, digital form of intelligence, and despit
 
 > "It is so black a black box, that we don't even know if it's a black box"
 > 
->- A wise man maybe
+>- a wise man maybe
 
 Contemporary state-of-the-art models have several modules, each with its own set of components. This would mean different types of model architectures, learning strategies, memory modules, etc. These components and their interactions are vast in numbers and diverse in function. Although, it is precisely that: their collective strength, and the ways in which they interact, that gives rise to the contemporary form of intelligence. 
 
@@ -37,12 +37,13 @@ As a prerequisite, please refer to the works of 3blue1brown to get an intuitive 
 ### Saxe et al 2014
 
 I would like to build this series around two questions:
+
 1. How has research shaped our understanding of artificial intelligence?
 2. What can foundational papers teach us about the way scientists think?​
 
 With this notion in mind, I decided to start with the following paper from 2014:
 
-> Andrew Saxe Et Al- 2014, 'Exact solutions to the nonlinear dynamics of learning in deep linear neural networks'
+"Andrew Saxe Et Al- 2014, 'Exact solutions to the nonlinear dynamics of learning in deep linear neural networks'"
 
 The paper addresses several fundamental questions:
 - What sets the timescales of learning? Why does a network learn somethings slowly and others quickly?
@@ -54,23 +55,24 @@ Even with the complexities of modern generative models stripped away, understand
 
 > "My brain too is a complex system. An inferiority complex system."
 > 
->​- the self aware wise man
+> - the self aware wise man
 
 This simplification makes the learning dynamics easier to work with, allowing us to move difficult computations from the realm of numerical experimentation to analytical solutions — something we can work through with pen and paper.
 
 ---
 ### Results Overview:
 
-"This 2014 paper studied a stripped-down kind of neural network simple enough that the researchers could work out exactly, how it learns. 
+This 2014 paper studied a stripped-down kind of neural network simple enough that the researchers could work out exactly, how it learns. 
 - They found that it learns the clearest, most common patterns in its data first and the subtler ones later.
 - Consequently, learning progresses in sudden bursts, separated by long stretches where the network appears to make little progress.
-- They also showed that a network's initial conditions influence how quickly different patterns are learned, providing insights that contributed to improved weight initialization strategies."
+- They also showed that a network's initial conditions influence how quickly different patterns are learned, providing insights that contributed to improved weight initialization strategies.
 
-More on how they reach these foundational conclusions, in the next blog. Bye!
+---
+
+More on how they reach these foundational conclusions, in the next part
 
 > "And I'll tell you all about it when I see you again"
 > 
 >- the wiz man
-
 
 ---
