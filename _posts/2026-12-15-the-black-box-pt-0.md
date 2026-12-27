@@ -12,24 +12,21 @@ section: Blogs
 
 I have always romanticised intellect. I grew up loving books, shows and other content with a protagonist who solves everything with wit. Sherlock Holmes, Birbal from Akbar-Birbal, and Frederick from the Five Find-Outers mysteries were all my heroes growing up.
 
-Though I enjoy the genre, I don't consider myself someone with refined logical faculties, and I'd like to take a step towards changing that. This series is an attempt to learn how scientific inquiry unfolds and to develop the right temperament for breaking down a complex problem. I'll do it with the help of authors who have tried to understand perhaps the most popular and certainly a very curious black-box problem: artificial intelligence.
+Though I enjoy the genre, I don't consider myself someone with refined logical faculties, and I'd like to take a step towards changing that. This series is an attempt to learn how scientific inquiry unfolds and to develop the right temperament for breaking down a complex problem. I'll do it with the help of authors who have tried to understand perhaps the most popular and certainly a very curious **black-box problem: artificial intelligence**.
 
+![]({{ '/assets/obsidian/img-2828.jpg' | relative_url }})
+
+> "No blackbox, you do not get one!"
+> 
+> - a wise man
 ---
 ### The Problem
 
 Despite creating a whole new digital form of intelligence and making substantial progress—especially over the past decade—we remain **faaaar** from understanding how each cog in the machine works and interacts with the others. 
 
-> "It is so black a black box, that we don't even know if it's a black box"
-> 
->- a wise man maybe
-
-
-![]({{ '/assets/obsidian/img-2828.jpg' | relative_url }})
-
-
 Contemporary state-of-the-art models have several modules, each with its own set of components. Different types of model architectures, learning strategies, memory modules, etc. These components and their interactions are vast in numbers and diverse in function. Yet it is precisely this-their collective strength and the ways in which they interact-that gives rise to artificial intelligence. 
 
-Even more than a decade ago, we could observe impressive capabilities emerging from a much simpler set of components — the very foundations upon which much of today's machinery is built: Neural Networks, Gradient Descent, and Backpropagation. In order to better understand intelligence, it is necessary to understand these first.
+Even more than a decade ago, we could observe impressive capabilities emerging from a much simpler set of components — the very foundations upon which much of today's machinery is built: **Neural Networks, Gradient Descent, and Backpropagation**. In order to better understand intelligence, it is necessary to understand these first.
 
 > "Descent deez balls"
 > 
@@ -55,16 +52,16 @@ The paper addresses several fundamental questions:
 - Does greedy unsupervised pre-training help? If so, when? 
 - Do the final representations depend on data or on the model?
 
-Even with the complexities of modern generative models stripped away, understanding how a neural network works remains challenging, largely because of the nonlinearities involved. Saxe et al. recognized this and chose to begin with deep linear neural networks instead.
+Even with the complexities of modern generative models stripped away, understanding how a neural network works remains challenging, largely because of the nonlinearities involved. Saxe et al. recognized this and chose to begin with deep **linear** neural networks instead.
 
 ![]({{ '/assets/obsidian/img-2826.jpg' | relative_url }})
 
 
+This simplification makes the learning dynamics easier to work with, allowing us to move difficult computations from the realm of numerical experimentation to analytical solutions — something we can work through with pen and paper.
+
 > "My brain too is a complex system. An inferiority complex system."
 > 
 > - the self aware wise man
-
-This simplification makes the learning dynamics easier to work with, allowing us to move difficult computations from the realm of numerical experimentation to analytical solutions — something we can work through with pen and paper.
 
 ---
 ### Results Overview:
