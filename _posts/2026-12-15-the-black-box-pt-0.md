@@ -19,6 +19,8 @@ Though I enjoy the genre, I don't consider myself someone with refined logical f
 > "No blackbox, you do not get one!"
 > 
 > - a wise man
+
+
 ---
 ### The Problem
 
